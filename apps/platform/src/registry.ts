@@ -68,6 +68,12 @@ export const isSlot = (manifest: GameManifest) => manifest.collection === 'slots
 export const slotFacts = (manifest: GameManifest): SlotFacts => readSlotFacts(manifest, factsFiles.get(manifest.id));
 export const slotReview = (id: string): SlotReview | null => readSlotReview(reviewFiles.get(id));
 
+/**
+ * The lobby's Standouts section, in display order: team rating 4 or more (Pierre ×3) and rated highly
+ * for originality by the team or the AI. Hand-picked, so it stays small enough to share.
+ */
+export const STANDOUT_IDS = ['crocodile-dentist', 'slice', 'bracket', 'penney', 'last-wicket', 'pivot'];
+
 const byId = new Map(games.map((g) => [g.manifest.id, g]));
 export const findGame = (id: string | undefined) => (id ? byId.get(id) : undefined);
 

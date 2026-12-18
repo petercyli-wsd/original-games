@@ -1,6 +1,6 @@
 import type { GameManifest, GameModule } from '@originals/game-sdk';
 import { describe, expect, it, vi } from 'vitest';
-import { buildRegistry, inLobbyOrder, lobbySection } from './registry';
+import { buildRegistry, findGame, inLobbyOrder, lobbySection, STANDOUT_IDS } from './registry';
 
 const manifest = (id: string, extra: Partial<GameManifest> = {}): GameManifest => ({
   id,
@@ -75,5 +75,11 @@ describe('slots collection', () => {
       entry('core', { status: 'live' }),
     ]);
     expect(ordered.map((g) => g.manifest.id)).toEqual(['core', 'classic', 'slot', 'proto']);
+  });
+});
+
+describe('standouts', () => {
+  it('lists only games in the lobby that are not retired', () => {
+    for (const id of STANDOUT_IDS) expect(findGame(id)?.manifest.status, id).toMatch(/^(live|beta|prototype)$/);
   });
 });
