@@ -8,7 +8,7 @@ import { GameTile } from '../components/GameTile';
 import { evaluationSummaries } from '../lib/evaluator';
 import { lobbyPath, reviewPrefs } from '../lib/preferences';
 import { ratingSummaries, ratingsEnabled } from '../lib/ratings';
-import { games, lobbySection, type GameEntry } from '../registry';
+import { games, lobbySection, STANDOUT_IDS, type GameEntry } from '../registry';
 
 const SECTIONS: { title: string; subtitle: string; section: number; folded?: boolean }[] = [
   { title: `Core ${BRAND.product}`, subtitle: 'Click any game to play instantly', section: 0 },
@@ -91,6 +91,12 @@ export function Lobby() {
     },
   );
   const filtered = Boolean(mechanic || collection || needle || unrated);
+  // ?section=standouts shows only the Standouts, as a link to share.
+  const standoutsOnly = params.get('section') === 'standouts';
+  const standouts =
+    sort === 'featured'
+      ? STANDOUT_IDS.flatMap((id) => ordered.filter((g) => g.manifest.id === id))
+      : ordered.filter((g) => STANDOUT_IDS.includes(g.manifest.id));
 
   return (
     <main className="lobby">
@@ -157,7 +163,9 @@ export function Lobby() {
           <p className="empty">No games yet. Run `npm run new-game` to add one.</p>
         ))}
 
-      {SECTIONS.map((s) => (
+      <Section title="Standouts" subtitle="Our most original games, rated highest by the team" entries={standouts} />
+
+      {!standoutsOnly && SECTIONS.map((s) => (
         <Section
           key={s.title}
           title={s.title}
