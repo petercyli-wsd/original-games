@@ -7,7 +7,7 @@ export default defineManifest({
   tagline: 'Wins slide away and climb a ladder. In the storm, one reel is buried in wild snow.',
   mechanic: 'slots',
   collection: 'slots',
-  status: 'prototype',
+  status: 'retired',
   revision: {
     kind: 'new',
     date: '2026-11-16',

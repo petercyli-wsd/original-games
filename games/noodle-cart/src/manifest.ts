@@ -6,7 +6,7 @@ export default defineManifest({
   tagline: 'A cook runs one reel wild; in Dinner rush, orders pile up.',
   mechanic: 'slots',
   collection: 'slots',
-  status: 'prototype',
+  status: 'retired',
   rtp: 0.96,
   maxMultiplier: 1000,
   volatility: ['medium'],

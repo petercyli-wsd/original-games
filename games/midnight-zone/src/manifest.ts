@@ -6,7 +6,7 @@ export default defineManifest({
   tagline: 'Pay-anywhere tumbles. In The Abyss each tumble opens a deeper row.',
   mechanic: 'slots',
   collection: 'slots',
-  status: 'prototype',
+  status: 'retired',
   revision: {
     kind: 'new',
     date: '2026-11-16',
