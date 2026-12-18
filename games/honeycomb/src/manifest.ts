@@ -7,7 +7,7 @@ export default defineManifest({
   tagline: 'Honey on every reel fills the comb; the queen multiplies it.',
   mechanic: 'slots',
   collection: 'slots',
-  status: 'prototype',
+  status: 'retired',
   rtp: facts.rtp,
   maxMultiplier: facts.maxWin,
   volatility: ['high'],

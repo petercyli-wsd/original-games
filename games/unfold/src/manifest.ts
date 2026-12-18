@@ -6,7 +6,7 @@ export default defineManifest({
   tagline: 'In free folds, squares open into animals only.',
   collection: 'slots',
   mechanic: 'slots',
-  status: 'prototype',
+  status: 'retired',
   revision: { kind: 'new', date: '2026-11-16', note: 'Paper-fold ways slot; in free folds, bigger squares open into animals only.' },
   rtp: 0.96,
   maxMultiplier: 1500,

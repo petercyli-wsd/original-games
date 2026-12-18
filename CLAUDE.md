@@ -188,21 +188,9 @@ A third collection, `collection: 'slots'`, with its own lobby section "Slots". I
 - **Collections:** `originals` and `classics` (casino classics and Stake/Roobet replicas, `docs/CLASSICS.md`).
 - **Forking:** team-reviewed games are forked rather than edited, so their reviews stay attached to the version reviewed. Games without a team rating may be edited in place.
 
-## Current state: slots (2026-11-16)
+## Current state: slots (2026-12-18)
 
-| Branch / worktree | State |
-|---|---|
-| `main` | PR #9 merged and live: the slots pipeline and 9 batch-1 slots (prototype; Hi-Score retired after one repair, 3.12). |
-| `slots-r2`, worktree `../original-games-r2` | Repair round 2. Committed:<br>• noodle-cart, escapement, honeycomb, unfold, grand-finale: their final repair rounds, each with a theme-native rule;<br>• caldera round 1: "lava stays", with `power_wild_level` ported;<br>• `expanding_grid_structural` ported (for midnight-zone);<br>• kit rounds 11 and 12.<br>In progress, paused by the spend limit: midnight-zone and whiteout round 1, and kit round 13 (a combined multiplier chip). |
-| `slots-r2-reviews`, worktree `../original-games-review` | Reviews of grand-finale (3.24), whiteout (3.24), midnight-zone (3.15) and caldera (3.24). All fail on uniqueness. To be merged into `slots-r2`. |
-
-Next:
-1. Finish the repairs.
-2. Merge `slots-r2-reviews` into `slots-r2`.
-3. Give all 8 games fresh reviews, then decide keep or Archive.
-4. PR, CI, merge (Peter allows merging on green), and verify the deploy.
-
-Calibration from team and manager ratings comes later. Peter wants the manager to play and rate on the live site.
+**The Slots section is archived (Peter, 2026-12-18).** All 9 slots have status `retired`. They are playable in the folded Archive with their reviews, and the lobby hides the empty Slots section. None passed the gate: the best was noodle-cart at 3.44 against 3.5, and uniqueness was the usual blocker. The per-game scores and the reason are in `docs/SLOT-CATALOGUE.md` ("Retired"). The pipeline, kit, engine port and `/search-slots` (on hold) stay in the repo. A slot goes back in the lobby only on Peter's word.
 
 ## Current state: Originals (2026-11-13; update this section as it changes)
 

@@ -25,6 +25,19 @@ Concepts that failed the screen, and builds that failed the gate after two repai
 
 Kept slots later moved to the Archive (status `retired`). Write the reason for each.
 
+- 2026-12-18 · the whole Slots section, on Peter's call. None of the 8 prototypes had passed the AI gate (overall 3.5) after repair round 2, so the lobby's Slots section is empty and hidden. All 8 stay playable in the Archive with their reviews.
+
+  | Id | Name | Last AI overall |
+  |---|---|---|
+  | `noodle-cart` | Noodle Cart | 3.44 |
+  | `caldera` | Caldera | 3.24 |
+  | `escapement` | Escapement | 3.24 |
+  | `grand-finale` | Grand Finale | 3.24 |
+  | `honeycomb` | Honeycomb | 3.24 |
+  | `whiteout` | Whiteout | 3.24 |
+  | `midnight-zone` | Midnight Zone | 3.15 |
+  | `unfold` | Unfold | 2.88 |
+
 ## Batches
 
 One section per `/generate-slots` batch or `/search-slots` cycle. Each section has:
